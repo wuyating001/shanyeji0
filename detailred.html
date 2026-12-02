@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f9f6f0">
+<title>山野集 | 云游·山水间（朱红色）</title>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="detail" data-key="red" class="page-detail">
+
+<main>
+  <div class="wrap detail-wrap">
+    <div class="detail-grid">
+      <div class="gallery">
+        <div class="main"><img id="mainImg" src="assets/img/shoe-red.jpg" alt="云游·山水间 朱红色"></div>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+
+      <div class="detail-info">
+        <div class="crumb"><a href="index.html" data-i18n="nav.home"></a> / <a href="products.html" data-i18n="nav.series"></a> / <span id="crumbName"></span></div>
+        <h1 id="dTitle"></h1>
+        <div class="subline" id="dSub"></div>
+        <div class="price-row">
+          <span class="now" id="dPrice"></span>
+          <span class="was" data-money="159"></span>
+        </div>
+        <div class="price-note" data-i18n="common.priceRef"></div>
+        <p class="desc" id="dDesc"></p>
+
+        <div class="label" data-i18n="detail.sizeLabel"></div>
+        <div class="sizes" id="sizes"></div>
+
+        <div class="label" data-i18n="detail.qtyLabel"></div>
+        <div class="qty-line">
+          <div class="stepper">
+            <button type="button" id="qMinus">−</button><span id="qNum">1</span><button type="button" id="qPlus">+</button>
+          </div>
+          <span class="note" data-i18n="detail.stock"></span>
+        </div>
+
+        <div class="buy-actions">
+          <button class="btn btn-ghost" id="addCart" type="button" data-i18n="detail.addCart"></button>
+          <button class="btn btn-solid" id="buyNow" type="button" data-i18n="detail.buyNow"></button>
+        </div>
+
+        <div class="perks" id="perks"></div>
+
+        <div class="spec-table" id="specTable"></div>
+
+        <div class="label" style="margin-top:26px" data-i18n="detail.serviceTitle"></div>
+        <table class="info-table">
+          <tr><th data-i18n="index.infoShip"></th><td data-region="ship"></td></tr>
+          <tr><th data-i18n="index.infoPay"></th><td data-region="pay"></td></tr>
+          <tr><th data-i18n="index.infoPromise"></th><td data-region="promise"></td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="section-head" style="margin-top:clamp(40px,8vh,80px)">
+      <div class="left">
+        <div class="eyebrow" data-i18n="detail.recEye"></div>
+        <h2 class="h-display h2" style="margin-top:12px" data-i18n="detail.recTitle"></h2>
+      </div>
+    </div>
+    <div class="grid-3" id="recGrid"></div>
+  </div>
+
+  <div class="buybar" id="buyBar">
+    <div class="bp"><div class="n" data-i18n="detail.barPrice"></div><div class="v" id="barPrice"></div></div>
+    <button class="btn btn-solid" id="barAdd" type="button" data-i18n="detail.barBuy"></button>
+  </div>
+</main>
+
+<script src="assets/js/qrcode.js"></script>
+<script src="assets/js/lan.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/page-detail.js"></script>
+</body>
+</html>
